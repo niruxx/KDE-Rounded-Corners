@@ -1,0 +1,5 @@
+set(__QT_DEPLOY_TARGETS "kwin_shapecorners_config;kwin4_effect_shapecorners")
+set(__QT_DEPLOY_TARGET_kwin_shapecorners_config_FILE "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/bin/kwin/effects/configs/kwin_shapecorners_config.so")
+set(__QT_DEPLOY_TARGET_kwin_shapecorners_config_TYPE MODULE_LIBRARY)
+set(__QT_DEPLOY_TARGET_kwin4_effect_shapecorners_FILE "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/bin/kwin/effects/plugins/kwin4_effect_shapecorners.so")
+set(__QT_DEPLOY_TARGET_kwin4_effect_shapecorners_TYPE MODULE_LIBRARY)

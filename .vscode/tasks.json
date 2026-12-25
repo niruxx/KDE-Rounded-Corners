@@ -8,10 +8,7 @@
                 "id": "cloud-download"
             },
             "command": "mkdir -p ${workspaceFolder}/build/src/shaders && cd ${workspaceFolder}/build/src/shaders && wget -cq https://raw.githubusercontent.com/KDE/kwin/refs/heads/master/src/opengl/colormanagement.glsl && wget -cq https://raw.githubusercontent.com/KDE/kwin/refs/heads/master/src/opengl/saturation.glsl",
-            "problemMatcher": [],
-            "runOptions": {
-                "runOn": "folderOpen"
-            }
+            "problemMatcher": []
         },
         {
             "type": "shell",

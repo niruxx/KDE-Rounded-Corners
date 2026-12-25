@@ -1,0 +1,178 @@
+/****************************************************************************
+** Meta object code from reading C++ file 'plugin.cpp'
+**
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.12.1)
+**
+** WARNING! All changes made in this file will be lost!
+*****************************************************************************/
+
+#include <QtCore/qmetatype.h>
+#include <QtCore/qplugin.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
+#if !defined(Q_MOC_OUTPUT_REVISION)
+#error "The header file 'plugin.cpp' doesn't include <QObject>."
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.12.1. It"
+#error "cannot be used with the include files from this version of Qt."
+#error "(The moc has changed too much.)"
+#endif
+
+#ifndef Q_CONSTINIT
+#define Q_CONSTINIT
+#endif
+
+QT_WARNING_PUSH
+QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
+namespace {
+struct qt_meta_tag_ZN12ShapeCorners32kwin_shapecorners_config_factoryE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto ShapeCorners::kwin_shapecorners_config_factory::qt_create_metaobjectdata<qt_meta_tag_ZN12ShapeCorners32kwin_shapecorners_config_factoryE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "ShapeCorners::kwin_shapecorners_config_factory"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<kwin_shapecorners_config_factory, qt_meta_tag_ZN12ShapeCorners32kwin_shapecorners_config_factoryE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject ShapeCorners::kwin_shapecorners_config_factory::staticMetaObject = { {
+    QMetaObject::SuperData::link<KPluginFactory::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN12ShapeCorners32kwin_shapecorners_config_factoryE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN12ShapeCorners32kwin_shapecorners_config_factoryE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN12ShapeCorners32kwin_shapecorners_config_factoryE_t>.metaTypes,
+    nullptr
+} };
+
+void ShapeCorners::kwin_shapecorners_config_factory::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<kwin_shapecorners_config_factory *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *ShapeCorners::kwin_shapecorners_config_factory::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *ShapeCorners::kwin_shapecorners_config_factory::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN12ShapeCorners32kwin_shapecorners_config_factoryE_t>.strings))
+        return static_cast<void*>(this);
+    if (!strcmp(_clname, "org.kde.KPluginFactory"))
+        return static_cast< KPluginFactory*>(this);
+    return KPluginFactory::qt_metacast(_clname);
+}
+
+int ShapeCorners::kwin_shapecorners_config_factory::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = KPluginFactory::qt_metacall(_c, _id, _a);
+    return _id;
+}
+using namespace ShapeCorners;
+
+#ifdef QT_MOC_EXPORT_PLUGIN_V2
+static constexpr unsigned char qt_pluginMetaDataV2_kwin_shapecorners_config_factory[] = {
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x20,  'k',  'w',  'i',  'n',  '_', 
+    's',  'h',  'a',  'p',  'e',  'c',  'o',  'r', 
+    'n',  'e',  'r',  's',  '_',  'c',  'o',  'n', 
+    'f',  'i',  'g',  '_',  'f',  'a',  'c',  't', 
+    'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa2,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa3,  0x64,  'N',  'a',  'm',  'e', 
+    0x78,  0x27,  'R',  'o',  'u',  'n',  'd',  'e', 
+    'd',  ' ',  'C',  'o',  'r',  'n',  'e',  'r', 
+    's',  ' ',  '(',  'f',  'o',  'r',  'm',  'e', 
+    'r',  'l',  'y',  ' ',  'S',  'h',  'a',  'p', 
+    'e',  'C',  'o',  'r',  'n',  'e',  'r',  's', 
+    ')',  0x68,  'N',  'a',  'm',  'e',  '[',  'r', 
+    'u',  ']',  0x78,  0x21,  uchar('\xd0'), uchar('\x97'), uchar('\xd0'), uchar('\xb0'),
+    uchar('\xd0'), uchar('\xba'), uchar('\xd1'), uchar('\x80'), uchar('\xd1'), uchar('\x83'), uchar('\xd0'), uchar('\xb3'),
+    uchar('\xd0'), uchar('\xbb'), uchar('\xd0'), uchar('\xb5'), uchar('\xd0'), uchar('\xbd'), uchar('\xd0'), uchar('\xbd'),
+    uchar('\xd1'), uchar('\x8b'), uchar('\xd0'), uchar('\xb5'), ' ',  uchar('\xd1'), uchar('\x83'), uchar('\xd0'),
+    uchar('\xb3'), uchar('\xd0'), uchar('\xbb'), uchar('\xd1'), uchar('\x8b'), 0x6c,  'S',  'e', 
+    'r',  'v',  'i',  'c',  'e',  'T',  'y',  'p', 
+    'e',  's',  0x81,  0x68,  'K',  'C',  'M',  'o', 
+    'd',  'u',  'l',  'e',  0x76,  'X',  '-',  'K', 
+    'D',  'E',  '-',  'P',  'a',  'r',  'e',  'n', 
+    't',  'C',  'o',  'm',  'p',  'o',  'n',  'e', 
+    'n',  't',  's',  0x81,  0x78,  0x19,  'k',  'w', 
+    'i',  'n',  '4',  '_',  'e',  'f',  'f',  'e', 
+    'c',  't',  '_',  's',  'h',  'a',  'p',  'e', 
+    'c',  'o',  'r',  'n',  'e',  'r',  's', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN_V2(ShapeCorners::kwin_shapecorners_config_factory, kwin_shapecorners_config_factory, qt_pluginMetaDataV2_kwin_shapecorners_config_factory)
+#else
+QT_PLUGIN_METADATA_SECTION
+Q_CONSTINIT static constexpr unsigned char qt_pluginMetaData_kwin_shapecorners_config_factory[] = {
+    'Q', 'T', 'M', 'E', 'T', 'A', 'D', 'A', 'T', 'A', ' ', '!',
+    // metadata version, Qt version, architectural requirements
+    0, QT_VERSION_MAJOR, QT_VERSION_MINOR, qPluginArchRequirements(),
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x20,  'k',  'w',  'i',  'n',  '_', 
+    's',  'h',  'a',  'p',  'e',  'c',  'o',  'r', 
+    'n',  'e',  'r',  's',  '_',  'c',  'o',  'n', 
+    'f',  'i',  'g',  '_',  'f',  'a',  'c',  't', 
+    'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa2,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa3,  0x64,  'N',  'a',  'm',  'e', 
+    0x78,  0x27,  'R',  'o',  'u',  'n',  'd',  'e', 
+    'd',  ' ',  'C',  'o',  'r',  'n',  'e',  'r', 
+    's',  ' ',  '(',  'f',  'o',  'r',  'm',  'e', 
+    'r',  'l',  'y',  ' ',  'S',  'h',  'a',  'p', 
+    'e',  'C',  'o',  'r',  'n',  'e',  'r',  's', 
+    ')',  0x68,  'N',  'a',  'm',  'e',  '[',  'r', 
+    'u',  ']',  0x78,  0x21,  uchar('\xd0'), uchar('\x97'), uchar('\xd0'), uchar('\xb0'),
+    uchar('\xd0'), uchar('\xba'), uchar('\xd1'), uchar('\x80'), uchar('\xd1'), uchar('\x83'), uchar('\xd0'), uchar('\xb3'),
+    uchar('\xd0'), uchar('\xbb'), uchar('\xd0'), uchar('\xb5'), uchar('\xd0'), uchar('\xbd'), uchar('\xd0'), uchar('\xbd'),
+    uchar('\xd1'), uchar('\x8b'), uchar('\xd0'), uchar('\xb5'), ' ',  uchar('\xd1'), uchar('\x83'), uchar('\xd0'),
+    uchar('\xb3'), uchar('\xd0'), uchar('\xbb'), uchar('\xd1'), uchar('\x8b'), 0x6c,  'S',  'e', 
+    'r',  'v',  'i',  'c',  'e',  'T',  'y',  'p', 
+    'e',  's',  0x81,  0x68,  'K',  'C',  'M',  'o', 
+    'd',  'u',  'l',  'e',  0x76,  'X',  '-',  'K', 
+    'D',  'E',  '-',  'P',  'a',  'r',  'e',  'n', 
+    't',  'C',  'o',  'm',  'p',  'o',  'n',  'e', 
+    'n',  't',  's',  0x81,  0x78,  0x19,  'k',  'w', 
+    'i',  'n',  '4',  '_',  'e',  'f',  'f',  'e', 
+    'c',  't',  '_',  's',  'h',  'a',  'p',  'e', 
+    'c',  'o',  'r',  'n',  'e',  'r',  's', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN(ShapeCorners::kwin_shapecorners_config_factory, kwin_shapecorners_config_factory)
+#endif  // QT_MOC_EXPORT_PLUGIN_V2
+
+QT_WARNING_POP

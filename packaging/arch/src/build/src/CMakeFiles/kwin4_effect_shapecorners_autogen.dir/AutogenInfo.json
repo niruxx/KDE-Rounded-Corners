@@ -1,0 +1,226 @@
+{
+	"BUILD_DIR" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/kwin4_effect_shapecorners_autogen",
+	"CMAKE_BINARY_DIR" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/CMakeLists.txt",
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/Config.kcfgc"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners",
+	"CROSS_CONFIG" : false,
+	"CXX_MODULE_UNITS" : [],
+	"DEP_FILE" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/kwin4_effect_shapecorners_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "kwin4_effect_shapecorners_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/Animation.h",
+			"Mu",
+			"EWIEGA46WW/moc_Animation.cpp",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/Effect.h",
+			"Mu",
+			"EWIEGA46WW/moc_Effect.cpp",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/FloatColor.h",
+			"Mu",
+			"EWIEGA46WW/moc_FloatColor.cpp",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/Shader.h",
+			"Mu",
+			"EWIEGA46WW/moc_Shader.cpp",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/TileChecker.h",
+			"Mu",
+			"EWIEGA46WW/moc_TileChecker.cpp",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/Window.h",
+			"Mu",
+			"EWIEGA46WW/moc_Window.cpp",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/WindowConfig.h",
+			"Mu",
+			"EWIEGA46WW/moc_WindowConfig.cpp",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/WindowManager.h",
+			"Mu",
+			"EWIEGA46WW/moc_WindowManager.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/kwin4_effect_shapecorners_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/kwin4_effect_shapecorners_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"KCOREADDONS_LIB",
+		"KPLUGINFACTORY_PLUGIN_CLASS_INTERNAL_NAME=kwin4_effect_shapecorners_factory",
+		"KWIN_PLUGIN_VERSION_NUM=395268",
+		"QT_CORE_LIB",
+		"QT_DBUS_LIB",
+		"QT_GUI_LIB",
+		"QT_NETWORK_LIB",
+		"QT_NO_CAST_FROM_ASCII",
+		"QT_NO_CAST_FROM_BYTEARRAY",
+		"QT_NO_CAST_TO_ASCII",
+		"QT_NO_DEBUG",
+		"QT_NO_FOREACH",
+		"QT_NO_KEYWORDS",
+		"QT_NO_NARROWING_CONVERSIONS_IN_CONNECT",
+		"QT_NO_URL_CAST_FROM_STRING",
+		"QT_OPENGL_LIB",
+		"QT_QMLINTEGRATION_LIB",
+		"QT_QML_LIB",
+		"QT_QUICK_LIB",
+		"QT_STRICT_ITERATORS",
+		"QT_USE_QSTRINGBUILDER",
+		"QT_WIDGETS_LIB",
+		"VULKAN_HPP_ASSERT_ON_RESULT=void",
+		"VULKAN_HPP_HANDLES_MOVE_EXCHANGE=1",
+		"VULKAN_HPP_NO_EXCEPTIONS=1",
+		"VULKAN_HPP_NO_SPACESHIP_OPERATOR=1",
+		"VULKAN_HPP_TYPESAFE_CONVERSION=1",
+		"_GNU_SOURCE",
+		"_LARGEFILE64_SOURCE",
+		"kwin4_effect_shapecorners_EXPORTS"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src",
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src",
+		"/usr/include/qt6/QtDBus",
+		"/usr/include/qt6",
+		"/usr/include/qt6/QtCore",
+		"/usr/lib/qt6/mkspecs/linux-g++",
+		"/usr/include/KF6/KConfig",
+		"/usr/include/KF6/KConfigGui",
+		"/usr/include/qt6/QtGui",
+		"/usr/include/KF6/KConfigCore",
+		"/usr/include/kwin",
+		"/usr/include/qt6/QtQuick",
+		"/usr/include/qt6/QtQml",
+		"/usr/include/qt6/QtQmlIntegration",
+		"/usr/include/qt6/QtNetwork",
+		"/usr/include/qt6/QtOpenGL",
+		"/usr/include/qt6/QtWidgets",
+		"/usr/include/KF6/KCoreAddons",
+		"/usr/include/KF6/KWindowSystem",
+		"/usr/include/libdrm",
+		"/usr/include/qt6/QtCore/6.12.1",
+		"/usr/include/qt6/QtCore/6.12.1/QtCore",
+		"/usr/include",
+		"/usr/include/c++/16",
+		"/usr/include/c++/16/x86_64-pc-linux-gnu",
+		"/usr/include/c++/16/backward",
+		"/usr/lib/gcc/x86_64-pc-linux-gnu/16/include",
+		"/usr/local/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS",
+		"K_PLUGIN_FACTORY",
+		"K_PLUGIN_CLASS",
+		"K_PLUGIN_FACTORY_WITH_JSON",
+		"K_PLUGIN_CLASS_WITH_JSON"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/c++",
+		"-std=c++20",
+		"-w",
+		"-dM",
+		"-E",
+		"/usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/kwin4_effect_shapecorners_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : 
+	[
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/Config.cpp",
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/Config.h"
+	],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 12,
+	"PARSE_CACHE_FILE" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/CMakeFiles/kwin4_effect_shapecorners_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt6/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 12,
+	"SETTINGS_FILE" : "/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/CMakeFiles/kwin4_effect_shapecorners_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/Animation.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/Effect.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/Shader.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/TileChecker.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/Window.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/WindowConfig.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/WindowManager.cpp",
+			"Mu",
+			null
+		],
+		[
+			"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/src/plugin.cpp",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

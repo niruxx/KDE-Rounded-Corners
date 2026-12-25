@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/cmake_install.cmake",
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/cmake_install.cmake",
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/kcm/cmake_install.cmake",
+		"/home/niruxxdaboi/Documents/GitHub/KDE-Rounded-Corners/packaging/arch/src/build/src/shaders/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

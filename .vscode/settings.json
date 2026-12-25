@@ -20,8 +20,8 @@
     // cmake
     // ==============================================================
     "cmake.generator": "Unix Makefiles",
-    "cmake.configureOnOpen": true,
-    "cmake.automaticReconfigure": true,
+    "cmake.configureOnOpen": false,
+    "cmake.automaticReconfigure": false,
     "cmake.buildDirectory": "${workspaceFolder}/build",
     "cmake.parallelJobs": 0,
     "cmake.deleteBuildDirOnCleanConfigure": true,

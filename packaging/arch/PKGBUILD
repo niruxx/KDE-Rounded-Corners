@@ -1,0 +1,85 @@
+# Local Arch Linux PKGBUILD for the checked-out KDE-Rounded-Corners repo.
+# Run from this directory on an Arch Linux host:
+#   makepkg -si
+# Or build the .pkg.tar.zst without installing:
+#   makepkg -s
+
+pkgname=kwin-effect-rounded-corners-git
+pkgver=0.7.2.r757.g65f5684
+pkgrel=1
+pkgdesc='Rounds the corners of your windows in KDE Plasma 6 (built from local checkout)'
+arch=('x86_64' 'aarch64')
+url='https://github.com/matinlotfali/KDE-Rounded-Corners'
+license=('GPL-3.0-or-later')
+depends=(
+  'kwin'
+  'qt6-base'
+  'kconfig'
+  'kconfigwidgets'
+  'kcmutils'
+  'ki18n'
+  'kcoreaddons'
+  'libepoxy'
+  'libxcb'
+)
+makedepends=(
+  'cmake'
+  'extra-cmake-modules'
+  'gettext'
+  'git'
+  'vulkan-headers'
+)
+optdepends=(
+  'qt6-tools: provides qdbus6 for load.sh/unload.sh helper scripts'
+)
+provides=('kwin-effect-rounded-corners')
+conflicts=('kwin-effect-rounded-corners')
+install=kwin-effect-rounded-corners.install
+source=()
+sha256sums=()
+
+_repo_root() {
+  printf '%s' "$startdir/../.."
+}
+
+pkgver() {
+  local _root _ver _rev _hash
+  _root="$(_repo_root)"
+  _ver=$(sed -nE 's/^project\(kwin4_effect_shapecorners VERSION ([0-9.]+).*/\1/p' "$_root/CMakeLists.txt")
+  if [[ -d "$_root/.git" ]]; then
+    _rev=$(git -C "$_root" rev-list --count HEAD)
+    _hash=$(git -C "$_root" rev-parse --short HEAD)
+    printf '%s.r%s.g%s' "${_ver:-0.7.2}" "$_rev" "$_hash"
+  else
+    printf '%s' "${_ver:-0.7.2}"
+  fi
+}
+
+build() {
+  local _root
+  _root="$(_repo_root)"
+  cmake -B "$srcdir/build" -S "$_root" \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DBUILD_TESTING=OFF
+  cmake --build "$srcdir/build" -j"$(nproc)"
+}
+
+package() {
+  DESTDIR="$pkgdir" cmake --install "$srcdir/build"
+
+  # The effect only loads against the KWin upstream version it was compiled
+  # against, so pin 'kwin' in the built package metadata (stripping -pkgrel).
+  local _kwin_ver _pinned=() _dep
+  if pacman -Q kwin >/dev/null 2>&1; then
+    _kwin_ver=$(pacman -Q kwin | awk '{print $2}' | sed 's/-[^-]*$//')
+    for _dep in "${depends[@]}"; do
+      if [[ "$_dep" == 'kwin' ]]; then
+        _pinned+=("kwin=${_kwin_ver}")
+      else
+        _pinned+=("$_dep")
+      fi
+    done
+    depends=("${_pinned[@]}")
+  fi
+}
